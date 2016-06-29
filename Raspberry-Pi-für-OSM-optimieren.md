@@ -1,0 +1,1 @@
+Welche Raspberry Komponenten sollten für einen OSM-Import optimiert werden?
