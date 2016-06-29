@@ -11,7 +11,7 @@ Für einen OSM-Import benötigen zwei Komponenten höchste Priorität:
 Während des Importvorgangs sollten parallel keine weiteren Dienste auf dem Raspberry genutzt werden, somit kann osm2pgsql den RAM ohne Verzögerung zum Zwischenspeichern ausnutzen. Zusätzlicher CPU Speicher kann über die Raspbian-Konfiguration (raspi-config) freigegen werden: dort kann der GPU-Speicher auf den kleinsten Wert (16MB) gesetzt werden und die CPU bekommt automatisch mehr Speicherkapazität.
 
 #### Datenübertragungsrate der SD-Karte
-Hier stehen wir am Nadelöhr - der osm2pgsql-Importer kann noch so schnell arbeiten wollen, aber wenn er die verarbeiteten Daten (via RAM) nicht schnellstens auf die Platte bekommt, verzögert sich der gesamte Vorgang. Also was tun? Hier hilft nur eine kompatible SD-Karte mit einer schnellen Datenübertragungsrate. Offiziell gibt es leider keine Benchmarks oder Empfehlungen, eine normale UHC1 Class10 SD-Karte schafft lesend ~20MB/s und schreibend ~5MB/s - [Geschwindigkeit der SD-Karte testen.](https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=31925)
+Hier stehen wir am Nadelöhr - der osm2pgsql-Importer kann noch so schnell arbeiten wollen, aber wenn er die verarbeiteten Daten (via RAM) nicht schnellstens auf die Platte bekommt, verzögert sich der gesamte Vorgang. Also was tun? Hier hilft nur eine kompatible SD-Karte mit einer schnellen Datenübertragungsrate. Einen flüssigen Import hatte ich mit SD-Karten welche mehr als 14MB/s Lese- und Schreibgeschwindigkeit haben - [Geschwindigkeit der SD-Karte testen.](https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=31925)
 
 Einige Extrem SD-Karten sollen 50% mehr schaffen können - das wird von mir noch getestet!
 
