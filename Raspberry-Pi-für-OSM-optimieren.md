@@ -14,8 +14,6 @@ Während des Importvorgangs sollten parallel keine weiteren Dienste auf dem Rasp
 #### Datenübertragungsrate der SD-Karte
 Hier stehen wir am Nadelöhr - der osm2pgsql-Importer kann noch so schnell arbeiten wollen, aber wenn er die verarbeiteten Daten (via RAM) nicht schnellstens auf die Platte bekommt, verzögert sich der gesamte Vorgang. Also was tun? Hier hilft nur eine kompatible SD-Karte mit einer schnellen Datenübertragungsrate. Einen flüssigen Import hatte ich mit SD-Karten welche mehr als 14MB/s Lese- und Schreibgeschwindigkeit haben - [Geschwindigkeit der SD-Karte testen.](https://www.raspberrypi.org/forums/viewtopic.php?f=91&t=31925)
 
-Einige Extrem SD-Karten sollen 50% mehr schaffen können - das wird von mir noch getestet!
-
 #### Genügend Speicherkapazität
 OSM-Extrakte welche importiert werden sollen können sehr (sehr) viel Datenspeicher in Anspruch nehmen, zum einen hat das Rohextrakt (*.osm, *.osm.pbf, etc.) schon eine gewisse Datengröße aus der jedoch, nach dem Import, eine viel größere Datenmenge entsteht - hinzu kommt noch die temporäre Datenmenge während des Import-Vorgangs. Eure SD-Karte sollte mindestens 16GB groß sein, um wenigstens kleinere Imports ausführen zu können. Ich empfehle jedoch SD-Karten ab einer Größe von 32GB - beim Kauf ist auf die Kompatibilität zu achten. Ihr könnt entweder diese [Liste](http://elinux.org/RPi_SD_cards) oder die Rezessionen eures Lieblingsshops durchstöbern.
 
